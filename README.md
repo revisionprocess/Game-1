@@ -1,4 +1,6 @@
-# MushMash1 (4-player mushroom snake battle)
+# Game 1
+
+**MushMash** (4-player mushroom snake battle)
 
 A rebuild of *MushMash: Roots*: a four-player, snake-style survival arena game. Vanilla HTML5 Canvas + JavaScript with no dependencies. The visible game has no branding.
 
@@ -15,23 +17,23 @@ A rebuild of *MushMash: Roots*: a four-player, snake-style survival arena game. 
 | `tests/run-tests.mjs` | Automated gameplay, mobile and embed tests: `node tests/run-tests.mjs` (needs Playwright). |
 
 Live links:
-- **Latest version (always up to date):** https://revisionprocess.github.io/MushMash1/
-- **Each version, kept permanently:** `https://revisionprocess.github.io/MushMash1/vN/` (for example `/v2/`)
-- **List of all versions:** https://revisionprocess.github.io/MushMash1/versions.html
+- **Latest version (always up to date):** https://revisionprocess.github.io/Game-1/
+- **Each version, kept permanently:** `https://revisionprocess.github.io/Game-1/vN/` (for example `/v2/`)
+- **List of all versions:** https://revisionprocess.github.io/Game-1/versions.html
 
 To release an update, add an entry to `versions.json` and run `node tools/build.mjs`. That rebuilds the latest version and adds a new `docs/vN/` snapshot.
 
 ## Adding it to Squarespace
 
 **Option 1: button that opens the game in a new tab (works on every plan, best on phones)**
-Add a **Button** block and link it to `https://revisionprocess.github.io/MushMash1/`. Tick "open in new tab".
+Add a **Button** block and link it to `https://revisionprocess.github.io/Game-1/`. Tick "open in new tab".
 
 **Option 2: game embedded in the page**
 Add a **Code** block (Squarespace only runs JavaScript in Code blocks on plans that allow custom code) and paste:
 
 ```html
 <div data-arena-game style="width:100%;max-width:1100px;margin:0 auto;"></div>
-<script src="https://revisionprocess.github.io/MushMash1/arena-game.js"></script>
+<script src="https://revisionprocess.github.io/Game-1/arena-game.js"></script>
 ```
 
 Shopify works the same way: paste the snippet into a **Custom Liquid** section, or link a button to the standalone URL.

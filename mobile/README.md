@@ -2,8 +2,8 @@
 
 The iPhone edition of MushMash. It's an independent copy of the desktop game, forked from **desktop v19**. v19 itself is frozen and nothing here touches it.
 
-- **Play:** `https://revisionprocess.github.io/MushMash1/mobile/v1/`. The shortcut `/mobile/` always goes to the newest mobile version.
-- **Desktop (locked):** `https://revisionprocess.github.io/MushMash1/v19/`
+- **Play:** `https://revisionprocess.github.io/Game-1/mobile/v1/`. The shortcut `/mobile/` always goes to the newest mobile version.
+- **Desktop (locked):** `https://revisionprocess.github.io/Game-1/v19/`
 
 | Path | What it is |
 |---|---|
